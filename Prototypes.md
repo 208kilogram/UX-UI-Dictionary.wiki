@@ -1,0 +1,1 @@
+**Prototypes** are quick implementations of the final product that are used for the purpose of testing the user experience at an early stage of the project.
