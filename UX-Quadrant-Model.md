@@ -1,0 +1,1 @@
+The **Quadrant Model** organizes UX into 4 main disciplines: ExS (Experience Strategy), IxD (Interaction Design), UR (User Research), IA (Information Architecture).
