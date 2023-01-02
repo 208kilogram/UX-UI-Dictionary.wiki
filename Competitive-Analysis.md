@@ -1,0 +1,1 @@
+**Competitive Analysis* is an assessment of the strengths and weaknesses of the product's/service's competitors.
