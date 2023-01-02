@@ -1,1 +1,1 @@
-UX (User Experience) includes every experience or interaction a user has with a product or service.
+**UX (User Experience)** includes every experience or interaction a user has with a product or service.
