@@ -1,0 +1,1 @@
+**UI (User Interface)** refers to the actual interface of the product or service.
