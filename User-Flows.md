@@ -1,0 +1,1 @@
+**User Flows** map out the journey the user takes while performing a specific task.
