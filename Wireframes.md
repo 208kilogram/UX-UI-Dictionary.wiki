@@ -1,0 +1,1 @@
+**Wireframes** are initial blueprints of the design.
