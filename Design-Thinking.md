@@ -1,0 +1,1 @@
+**Design Thinking** helps to approach problems from the design perspective.
