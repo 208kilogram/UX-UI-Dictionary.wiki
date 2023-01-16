@@ -1,0 +1,1 @@
+**Quantitative Research** is a data-driven, indirect observation of the subject. Examples of quantitative research are **Surveys** and **Users' Usage Data**.
