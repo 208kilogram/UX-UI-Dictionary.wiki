@@ -1,0 +1,2 @@
+**UCD (User-Centered Design)** is a design method that places the user of a product/system at the center of every design and development decision.
+UCD means understanding the user's needs, thoughts, and behaviors and using this understanding throughout every aspect of the process.
