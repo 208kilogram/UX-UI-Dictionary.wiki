@@ -1,1 +1,1 @@
-The goal of UXD (User Experience Design) is to improve the utility, ease of use, and efficiency of the user's interaction with a product or service.
+The goal of **UXD (User Experience Design)** is to improve the utility, ease of use, and efficiency of the user's interaction with a product or service.
