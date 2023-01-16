@@ -1,0 +1,1 @@
+**Card Sorting** is a method for creating and organizing intuitive structures.
