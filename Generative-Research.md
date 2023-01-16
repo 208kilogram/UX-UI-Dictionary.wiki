@@ -1,1 +1,1 @@
-**Generative Research** or **Exploratory Research** is a type of research that helps designers understand the problem. Therefore it is conducted upfront. One example of Generative research is interviews.
+**Generative Research** or **Exploratory Research** is a type of research that helps designers understand the problem. Therefore it is conducted upfront. One example of Generative research is **Interviews**.
