@@ -1,1 +1,0 @@
-**Evaluative research** is a type of research that is conducted throughout the design process that helps designers evaluate how well are they solving the problem.
