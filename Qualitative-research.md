@@ -1,0 +1,1 @@
+**Qualitative research** involves direct observation of the subject, therefore **in-person interviews** are a great example of this type of research.
