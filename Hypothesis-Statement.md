@@ -1,0 +1,1 @@
+**Hypothesis Statement** format: We believe that by [doing this / building this feature / creating this experience] for [the name of your proto-persona], we will achieve [this quantitative / qualitative outcome].
