@@ -1,0 +1,1 @@
+A product is **inclusive** when it is designed for users of many different backgrounds.
