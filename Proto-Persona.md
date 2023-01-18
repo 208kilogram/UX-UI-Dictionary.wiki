@@ -1,0 +1,1 @@
+A **Proto-Persona** is a simple prototype of a Persona. A Proto-Persona is created at the beginning of the project by making assumptions about the hypothesized target audience. These assumptions can be validated during the project and transform the Proto-Persona into a full-fledged Persona. This way the elements of a Proto-Persona do not differ from those of a User Persona.
