@@ -1,0 +1,1 @@
+A product is **accessible** when it is designed for different capabilities. 
