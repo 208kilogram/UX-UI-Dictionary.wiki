@@ -1,0 +1,1 @@
+**Information Architecture** refers to the organization of information within a system. IA is a complex design structure that is represented by a sequence of things.

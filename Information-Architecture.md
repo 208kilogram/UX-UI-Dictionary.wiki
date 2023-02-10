@@ -1,1 +1,0 @@
-**Information Architecture** refers to the organization of information within a system.
