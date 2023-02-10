@@ -1,0 +1,1 @@
+**Library Science** is the study and implementation of "knowledge-organization systems."
