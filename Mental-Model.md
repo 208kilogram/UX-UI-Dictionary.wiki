@@ -1,0 +1,1 @@
+A **Mental Model** is what someone believes about a specific system or concept. Mental Models are beliefs. 
