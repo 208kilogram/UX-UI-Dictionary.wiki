@@ -1,0 +1,1 @@
+**Task Analysis** is a process that identifies the common steps of performing a certain task.
