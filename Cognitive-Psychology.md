@@ -1,0 +1,1 @@
+**Cognitive Psychology** involves the study of mental processes such as **Mental Models** and **Cognitive Load**.
