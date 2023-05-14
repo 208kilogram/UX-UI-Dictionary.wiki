@@ -1,0 +1,1 @@
+**GUI** is a type of interface that uses graphical elements such as icons, buttons, windows, and menus to allow users to interact with electronic devices.
