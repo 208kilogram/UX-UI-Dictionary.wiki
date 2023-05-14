@@ -1,0 +1,1 @@
+**HCI** is the science and study of how humans interact with computers and other digital systems.
