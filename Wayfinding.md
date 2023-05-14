@@ -1,0 +1,1 @@
+**Wayfinding** is the orientation and navigation of people in a physical space.
