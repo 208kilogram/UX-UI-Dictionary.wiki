@@ -1,0 +1,1 @@
+**Queue Psychology** focuses on improving the experience of waiting.
