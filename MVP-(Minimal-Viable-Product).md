@@ -1,0 +1,1 @@
+ An **MVP** is a version of a product or service that is developed with the bare minimum features necessary.
