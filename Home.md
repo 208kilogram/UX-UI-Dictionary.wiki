@@ -1,1 +1,1 @@
-Welcome to the UX-Dictionary by Klea Golemi
+Welcome to the UX/UI-Dictionary by Klea Golemi
