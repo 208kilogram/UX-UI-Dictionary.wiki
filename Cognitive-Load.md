@@ -1,0 +1,1 @@
+**Cognitive Load** refers to the amount of information our working memory can process at a given time.
